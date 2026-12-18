@@ -1,0 +1,10 @@
+{
+  "name": "negotiation-pairs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/engine.test.mjs tests/sync.test.mjs",
+    "dev": "npx serve public -l 5173",
+    "deploy": "firebase deploy"
+  }
+}

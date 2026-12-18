@@ -1,0 +1,7 @@
+node_modules/
+.firebase/
+*.log
+.DS_Store
+
+# Firebase web config and personal defaults (see public/firebase-config.example.js)
+public/firebase-config.js
